@@ -1,0 +1,12 @@
+def suma_naturales(n) :
+
+    if n< 1:
+        return n 
+    else:
+        return n + suma_naturales(n-1)
+
+
+m = input("Dame cuantos numeros quieres sumar:  ")
+numero = int(m)
+resultado = suma_naturales(numero)
+print(resultado)
